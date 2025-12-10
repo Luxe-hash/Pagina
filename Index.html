@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EcoViva - Productos Sostenibles</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #F4EDE2;
+            color: #2E3A23;
+        }
+        header {
+            background-color: #4B7F52;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 48px;
+        }
+        header p {
+            margin-top: 10px;
+            font-size: 20px;
+        }
+        section {
+            padding: 40px 10%;
+        }
+        .sobre {
+            background-color: #ffffff;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .productos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .producto {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .producto h3 {
+            margin-top: 0;
+            color: #4B7F52;
+        }
+        .cta {
+            text-align: center;
+            margin-top: 50px;
+        }
+        .cta button {
+            background-color: #4B7F52;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            font-size: 18px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        footer {
+            background-color: #2E3A23;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 14px;
+        }
+    .comprar-btn {
+            width: 100%;
+            background-color: #4B7F52;
+            color: white;
+            padding: 12px;
+            border: none;
+            margin-top: 10px;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background .3s ease;
+        }
+        .comprar-btn:hover {
+            background-color: #3A6342;
+        }
+    </style>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #F4F1EA;
+            color: #1F2A1E;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://picsum.photos/id/1018/1200/800');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 110px 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 60px;
+            font-weight: bold;
+        }
+        header p {
+            margin-top: 10px;
+            font-size: 24px;
+        }
+        section {
+            padding: 60px 10%;
+        }
+        .sobre {
+            background-color: #ffffff;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+        }
+        .productos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        .producto {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 14px rgba(0,0,0,0.1);
+            transition: transform .3s ease, box-shadow .3s ease;
+        }
+        .producto:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .producto img {
+            width: 100%;
+            border-radius: 12px;
+            margin-bottom: 15px;
+        }
+        .producto h3 {
+            margin-top: 0;
+            color: #4B7F52;
+        }
+
+        /* GALERÍA */
+        .galeria {
+            margin-top: 50px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        .galeria img {
+            width: 100%;
+            border-radius: 12px;
+            transition: transform .3s ease;
+        }
+        .galeria img:hover {
+            transform: scale(1.05);
+        }
+
+        .cta button {
+            background-color: #4B7F52;
+            color: white;
+            padding: 18px 40px;
+            border: none;
+            font-size: 20px;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background .3s ease;
+        }
+        .cta button:hover {
+            background-color: #3A6342;
+        }
+        footer {
+            background-color: #2E3A23;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 60px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>EcoViva</h1>
+        <p>Siente lo natural.</p>
+    </header>
+
+    <section>
+        <div class="sobre">
+            <h2>Sobre Nosotros</h2>
+            <p>
+                En EcoViva creemos que cada pequeño cambio suma. Creamos productos sostenibles que reemplazan alternativas contaminantes y ayudan a reducir tu huella ambiental sin sacrificar comodidad. Trabajamos con materiales biodegradables, procesos responsables y un profundo compromiso con el bienestar humano y del planeta.
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Nuestros Productos</h2>
+        <div class="productos">
+            <div class="producto">
+                <img src="https://i.pinimg.com/1200x/1a/1c/b2/1a1cb2d5b602646e44b39a877b08cc89.jpg" alt="Bolsa Compostable" />
+                <h3>Bolsa Compostable EcoViva</h3>
+                <p>Bolsa biodegradable para residuos orgánicos, perfecta para compostaje.</p>
+                <p><strong>Beneficio ecológico:</strong> Reduce residuos plásticos.</p>
+                <button class="comprar-btn">Comprar</button>
+            </div>
+
+            <div class="producto">
+                <img src="https://i.pinimg.com/736x/59/c4/4d/59c44d7d3546c187051efbc60298a718.jpg" alt="Cepillo de Bambú" />
+                <h3>Cepillo de Dientes de Bambú</h3>
+                <p>Cepillo biodegradable con mango de bambú natural.</p>
+                <p><strong>Beneficio ecológico:</strong> Alternativa sin plástico.</p>
+                <button class="comprar-btn">Comprar</button>
+            </div>
+
+            <div class="producto">
+                <img src="https://i.pinimg.com/1200x/e7/d4/58/e7d45866f8b7eb910019216fb189f98b.jpg" alt="Shampoo Sólido" />
+                <h3>Shampoo Sólido Natural</h3>
+                <p>Shampoo sin envase fabricado con aceites vegetales.</p>
+                <p><strong>Beneficio ecológico:</strong> Cero plástico y mayor duración.</p>
+                <button class="comprar-btn">Comprar</button>
+            </div>
+
+            <div class="producto">
+                <img src="https://i.pinimg.com/1200x/b3/bf/7a/b3bf7a2bd3daefaf5e48b717ec1f15d7.jpg" alt="Detergente Ecológico" />
+                <h3>Detergente Ecológico en Polvo</h3>
+                <p>Limpieza profunda sin químicos tóxicos.</p>
+                <p><strong>Beneficio ecológico:</strong> Biodegradable y seguro para el agua.</p>
+                <button class="comprar-btn">Comprar</button>
+            </div>
+
+            <div class="producto">
+                <img src="https://i.pinimg.com/1200x/38/80/cd/3880cd6bbb1c819a8ae1d062185bc642.jpg" alt="Servilletas Recicladas" />
+                <h3>Servilletas Recicladas</h3>
+                <p>Hechas con 100% papel reciclado.</p>
+                <p><strong>Beneficio ecológico:</strong> Reduce tala de árboles.</p>
+                <button class="comprar-btn">Comprar</button>
+            </div>
+
+            <div class="producto">
+                <img src="https://i.pinimg.com/1200x/e4/0e/61/e40e612de2860e49372ae203cc0328c3.jpg" alt="Kit Multiusos" />
+                <h3>Kit Multiusos EcoHome</h3>
+                <p>Pack de limpieza sin químicos ideal para el hogar.</p>
+                <p><strong>Beneficio ecológico:</strong> Sustituye productos contaminantes.</p>
+                <button class="comprar-btn">Comprar</button>
+            </div>
+        </div>
+            <div class="producto">
+                <h3>Cepillo de Dientes de Bambú</h3>
+                <p>Cepillo biodegradable con mango de bambú natural.</p>
+                <p><strong>Beneficio ecológico:</strong> Alternativa sin plástico.</p>
+            </div>
+            <div class="producto">
+                <h3>Shampoo Sólido Natural</h3>
+                <p>Shampoo sin envase fabricado con aceites vegetales.</p>
+                <p><strong>Beneficio ecológico:</strong> Cero plástico y mayor duración.</p>
+            </div>
+            <div class="producto">
+                <h3>Detergente Ecológico en Polvo</h3>
+                <p>Limpieza profunda sin químicos tóxicos.</p>
+                <p><strong>Beneficio ecológico:</strong> Biodegradable y seguro para el agua.</p>
+            </div>
+            <div class="producto">
+                <h3>Servilletas Recicladas</h3>
+                <p>Hechas con 100% papel reciclado.</p>
+                <p><strong>Beneficio ecológico:</strong> Reduce tala de árboles.</p>
+            </div>
+            <div class="producto">
+                <h3>Kit Multiusos EcoHome</h3>
+                <p>Pack de limpieza sin químicos ideal para el hogar.</p>
+                <p><strong>Beneficio ecológico:</strong> Sustituye productos contaminantes.</p>
+            </div>
+        </div>
+    </section>
+
+<section>
+    <h2>Galería EcoViva</h2>
+    <div class="galeria">
+        <img src="https://picsum.photos/id/1018/1200/800" alt="Naturaleza 1" />
+        <img src="https://picsum.photos/id/1020/1200/800" alt="Naturaleza 2" />
+        <img src="https://picsum.photos/id/1039/1200/800" alt="Producto ecológico" />
+        <img src="https://picsum.photos/id/1040/1200/800" alt="Sostenibilidad" />
+    </div>
+</section>
+
+<section class="cta">
+        <h2>Únete al cambio sostenible</h2>
+        <button>Explora nuestros productos</button>
+    </section>
+
+    <footer>
+        © 2025 EcoViva - Construyendo un futuro más verde
+    </footer>
+</body>
+</html>
